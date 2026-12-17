@@ -49,7 +49,11 @@ jobs:
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/${NDK_VERSION}"
           git clone --depth 1 --branch "$SING_BOX_VERSION" https://github.com/SagerNet/sing-box.git sing-box-src
           cd sing-box-src
-          go run ./cmd/internal/build_libbox -target android || make lib_android
+          go install -v github.com/sagernet/gomobile/cmd/gomobile@v0.1.4
+          go install -v github.com/sagernet/gomobile/cmd/gobind@v0.1.4
+          export PATH="$PATH:$(go env GOPATH)/bin"
+          gomobile init
+          go run ./cmd/internal/build_libbox -target android
           AAR="$(find . -maxdepth 3 -name 'libbox.aar' | head -n1)"
           test -n "$AAR"
           cp "$AAR" "$GITHUB_WORKSPACE/app/libs/libbox.aar"
