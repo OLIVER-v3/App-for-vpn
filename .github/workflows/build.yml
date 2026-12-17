@@ -30,12 +30,11 @@ jobs:
         with:
           go-version: "1.23"
 
-      - uses: android-actions/setup-android@v3
 
       - name: Install SDK / NDK
         run: |
-          yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;${NDK_VERSION}"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0" "ndk;${NDK_VERSION}"
 
       - name: Cache libbox.aar
         id: cache-libbox
