@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoxVPN</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="hotspot_title">Share via hotspot (proxy)</string>
+    <string name="hotspot_hint">Turn on to let devices on your hotspot / Wi-Fi use this VPN through a proxy on port 2080.</string>
+    <string name="hotspot_on">Set this as the Wi-Fi proxy (HTTP / SOCKS5) on the other device:</string>
+    <string name="hotspot_restart">Stop and start again to apply.</string>
+    <string name="paste">Paste</string>
+    <string name="scan">QR</string>
+    <string name="file">File</string>
+    <string name="servers">Servers (long-press to delete)</string>
+    <string name="imported">Imported %d server(s)</string>
+    <string name="no_links">No valid links found</string>
+    <string name="no_server">Add a server first</string>
+    <string name="perm_denied">VPN permission denied</string>
+    <string name="delete_confirm">Delete this server?</string>
+    <string name="notif_running">VPN is running</string>
+</resources>

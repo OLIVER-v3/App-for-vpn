@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoxVPN</string>
+    <string name="start">ចាប់ផ្តើម</string>
+    <string name="stop">បញ្ឈប់</string>
+    <string name="connecting">កំពុងភ្ជាប់…</string>
+    <string name="connected">បានភ្ជាប់</string>
+    <string name="disconnected">មិនបានភ្ជាប់</string>
+    <string name="hotspot_title">ចែករំលែកតាម Hotspot (proxy)</string>
+    <string name="hotspot_hint">បើកដើម្បីឲ្យឧបករណ៍ផ្សេងដែលភ្ជាប់ hotspot / Wi-Fi ប្រើ VPN នេះតាម proxy ច្រក 2080។</string>
+    <string name="hotspot_on">កំណត់ជា Wi-Fi proxy (HTTP / SOCKS5) នៅលើឧបករណ៍ម្ខាងទៀត៖</string>
+    <string name="hotspot_restart">សូមបញ្ឈប់ ហើយចាប់ផ្តើមម្តងទៀត ដើម្បីអនុវត្ត។</string>
+    <string name="paste">បិទភ្ជាប់</string>
+    <string name="scan">QR</string>
+    <string name="file">ឯកសារ</string>
+    <string name="servers">ម៉ាស៊ីនបម្រើ (ចុចជាប់ដើម្បីលុប)</string>
+    <string name="imported">បាននាំចូល %d ម៉ាស៊ីនបម្រើ</string>
+    <string name="no_links">រកមិនឃើញ link ត្រឹមត្រូវទេ</string>
+    <string name="no_server">សូមបន្ថែមម៉ាស៊ីនបម្រើជាមុនសិន</string>
+    <string name="perm_denied">ការអនុញ្ញាត VPN ត្រូវបានបដិសេធ</string>
+    <string name="delete_confirm">លុបម៉ាស៊ីនបម្រើនេះ?</string>
+    <string name="notif_running">VPN កំពុងដំណើរការ</string>
+</resources>
